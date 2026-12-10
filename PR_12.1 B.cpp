@@ -120,7 +120,7 @@ void PrintBIN(char* fname)
     Student s;
     int i = 0; // порядковий номер студента
 
-    // ширина таблиці: (2+10+4+14+4+4+5+4+4) + 9*3 + 1 = 79
+
     string line(79, '-');
     string dline(79, '=');
 

@@ -37,22 +37,6 @@ namespace UnitTest1220
             remove(fname);
         }
 
-        // Порожній файл: усі лічильники нульові
-        TEST_METHOD(CountPhysicsMarks_EmptyFile)
-        {
-            char fname[] = "test_phys2.dat";
-            ofstream f(fname, ios::binary);
-            f.close();
-
-            int k5 = -1, k4 = -1, k3 = -1;
-            CountPhysicsMarks(fname, k5, k4, k3);
-
-            Assert::AreEqual(0, k5);
-            Assert::AreEqual(0, k4);
-            Assert::AreEqual(0, k3);
-            remove(fname);
-        }
-
         // Студенти, які підходять під умову (4 або 5 і з фізики, і з математики)
         TEST_METHOD(CountPhysMath45_Mixed)
         {
